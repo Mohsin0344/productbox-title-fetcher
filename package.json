@@ -1,0 +1,21 @@
+{
+  "name": "productbox-title-fetcher",
+  "version": "1.0.0",
+  "description": "GET /I/want/title implemented four ways: callbacks, async.js, Promises, and RxJS streams",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start:callbacks": "node task1-callbacks/index.js",
+    "start:async": "node task2-async/index.js",
+    "start:promises": "node task3-promises/index.js",
+    "start:streams": "node bonus-streams/index.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "async": "^3.2.6",
+    "rxjs": "^7.8.1"
+  }
+}
